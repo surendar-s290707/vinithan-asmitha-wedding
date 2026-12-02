@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 960" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="velvetBase" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b0408"/>
+      <stop offset="50%" stop-color="#4a0e14"/>
+      <stop offset="100%" stop-color="#220306"/>
+    </linearGradient>
+    <linearGradient id="drapeFold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1c0204" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#69151e" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1c0204" stop-opacity="0.45"/>
+    </linearGradient>
+    <radialGradient id="lanternGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe9a6" stop-opacity="0.72"/>
+      <stop offset="45%" stop-color="#e5b95f" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#e5b95f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1440" height="960" fill="url(#velvetBase)"/>
+
+  <!-- Subtle Velvet Curtain Folds -->
+  <g fill="url(#drapeFold)">
+    <rect x="0" y="0" width="140" height="960"/>
+    <rect x="160" y="0" width="120" height="960"/>
+    <rect x="1160" y="0" width="120" height="960"/>
+    <rect x="1300" y="0" width="140" height="960"/>
+  </g>
+
+  <!-- Hanging Brass Lanterns Left & Right -->
+  <g transform="translate(210, 120)">
+    <line x1="0" y1="-120" x2="0" y2="20" stroke="#e7c47e" stroke-width="2" opacity="0.7"/>
+    <circle cx="0" cy="52" r="76" fill="url(#lanternGlow)"/>
+    <path d="M-18 28 L0 12 L18 28 L14 78 L-14 78 Z" fill="none" stroke="#e7c47e" stroke-width="2"/>
+    <circle cx="0" cy="52" r="8" fill="#ffeaa3"/>
+  </g>
+  <g transform="translate(1230, 140)">
+    <line x1="0" y1="-140" x2="0" y2="20" stroke="#e7c47e" stroke-width="2" opacity="0.7"/>
+    <circle cx="0" cy="52" r="76" fill="url(#lanternGlow)"/>
+    <path d="M-18 28 L0 12 L18 28 L14 78 L-14 78 Z" fill="none" stroke="#e7c47e" stroke-width="2"/>
+    <circle cx="0" cy="52" r="8" fill="#ffeaa3"/>
+  </g>
+
+  <!-- Upper Corner Jasmine Garlands -->
+  <g fill="none" stroke="#fff7e6" stroke-width="10" stroke-dasharray="5 4" opacity="0.65">
+    <path d="M-10 20 Q160 110 340 12"/>
+    <path d="M1100 12 Q1280 110 1450 20"/>
+  </g>
+  <g fill="#f0cd75" opacity="0.72">
+    <circle cx="140" cy="64" r="6"/><circle cx="240" cy="56" r="5"/>
+    <circle cx="1200" cy="56" r="5"/><circle cx="1300" cy="64" r="6"/>
+  </g>
+</svg>

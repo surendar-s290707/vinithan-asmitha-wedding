@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 960" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="mistForest" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cfe0d0"/>
+      <stop offset="45%" stop-color="#5d8364"/>
+      <stop offset="100%" stop-color="#1c3825"/>
+    </linearGradient>
+    <linearGradient id="cascade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="70%" stop-color="#dceff0" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="960" fill="url(#mistForest)"/>
+
+  <!-- Mossy Cliffs Left & Right -->
+  <path d="M0 160 Q170 210 265 440 L240 960 L0 960 Z" fill="#2c4532"/>
+  <path d="M800 140 Q620 220 535 460 L560 960 L800 960 Z" fill="#253b2b"/>
+
+  <!-- Cascading Waterfall -->
+  <path d="M295 210 Q395 195 495 210 L535 760 Q400 780 265 760 Z" fill="url(#cascade)"/>
+  <g stroke="#b7dce0" stroke-width="4" opacity="0.65">
+    <line x1="335" y1="240" x2="320" y2="730"/>
+    <line x1="395" y1="230" x2="395" y2="740"/>
+    <line x1="455" y1="240" x2="472" y2="730"/>
+  </g>
+
+  <!-- Pool & Mist -->
+  <ellipse cx="400" cy="800" rx="340" ry="70" fill="#e6f3f2" opacity="0.58"/>
+  <rect x="0" y="810" width="800" height="150" fill="#244b48" opacity="0.65"/>
+
+  <!-- Foreground Tropical Leaves -->
+  <g fill="#1c3523" opacity="0.88">
+    <path d="M0 960 Q95 790 210 740 Q140 860 95 960 Z"/>
+    <path d="M800 960 Q695 790 585 750 Q665 865 715 960 Z"/>
+  </g>
+</svg>

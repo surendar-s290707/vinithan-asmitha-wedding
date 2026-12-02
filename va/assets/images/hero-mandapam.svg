@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 960" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7efe2"/>
+      <stop offset="56%" stop-color="#f5e6ce"/>
+      <stop offset="84%" stop-color="#e7cda7"/>
+      <stop offset="100%" stop-color="#caa271"/>
+    </linearGradient>
+    <linearGradient id="doorEdge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2c140a"/>
+      <stop offset="65%" stop-color="#4e2917"/>
+      <stop offset="100%" stop-color="#693b21"/>
+    </linearGradient>
+    <linearGradient id="mandapamWood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7c4b25"/>
+      <stop offset="100%" stop-color="#472711"/>
+    </linearGradient>
+    <linearGradient id="bananaLeaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#879e47"/>
+      <stop offset="100%" stop-color="#4d6223"/>
+    </linearGradient>
+    <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffebb3" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#f0b94a" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#f0b94a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Warm Parchment Sky (Clean Upper 62% for Crisp Typography) -->
+  <rect width="1440" height="960" fill="url(#sky)"/>
+
+  <!-- Soft Distant Temple Gopuram Silhouette on Left Horizon -->
+  <g transform="translate(170, 640)" fill="#b9976f" opacity="0.36">
+    <polygon points="40,260 65,45 145,45 170,260"/>
+    <rect x="60" y="75" width="90" height="12" rx="2"/>
+    <rect x="55" y="110" width="100" height="12" rx="2"/>
+    <rect x="50" y="145" width="110" height="12" rx="2"/>
+    <rect x="46" y="180" width="118" height="12" rx="2"/>
+    <rect x="75" y="25" width="60" height="20" rx="4"/>
+    <circle cx="90" cy="20" r="4"/><circle cx="105" cy="18" r="5"/><circle cx="120" cy="20" r="4"/>
+  </g>
+
+  <!-- Soft Horizon Mist -->
+  <ellipse cx="720" cy="790" rx="760" ry="120" fill="#f7ead6" opacity="0.65"/>
+
+  <!-- Mandapam Base Platform -->
+  <rect x="340" y="888" width="760" height="72" fill="#8b623c" opacity="0.48"/>
+  <rect x="380" y="876" width="680" height="16" rx="4" fill="#a7784b" opacity="0.62"/>
+
+  <!-- Banana Leaves Left & Right of Mandapam -->
+  <g opacity="0.88">
+    <!-- Left Cluster -->
+    <path d="M475 880 Q445 730 355 615 Q425 650 475 745 Z" fill="url(#bananaLeaf)"/>
+    <path d="M478 880 Q462 700 415 570 Q468 625 492 735 Z" fill="#6f8735"/>
+    <path d="M472 880 Q410 770 305 705 Q385 715 458 790 Z" fill="#5e742b"/>
+    <!-- Right Cluster -->
+    <path d="M965 880 Q995 730 1085 615 Q1015 650 965 745 Z" fill="url(#bananaLeaf)"/>
+    <path d="M962 880 Q978 700 1025 570 Q972 625 948 735 Z" fill="#6f8735"/>
+    <path d="M968 880 Q1030 770 1135 705 Q1055 715 982 790 Z" fill="#5e742b"/>
+  </g>
+
+  <!-- Mandapam Pillars & Roof -->
+  <rect x="468" y="650" width="22" height="232" rx="4" fill="url(#mandapamWood)"/>
+  <rect x="950" y="650" width="22" height="232" rx="4" fill="url(#mandapamWood)"/>
+  <path d="M435 652 L475 618 L965 618 L1005 652 Z" fill="#6b3e1d"/>
+  <rect x="454" y="646" width="532" height="16" rx="4" fill="#8b552a"/>
+
+  <!-- Jasmine & Marigold Garlands Swag -->
+  <g fill="none" stroke="#fff9eb" stroke-width="11" stroke-linecap="round" opacity="0.92">
+    <path d="M480 660 Q600 725 720 662"/>
+    <path d="M720 662 Q840 725 960 660"/>
+    <path d="M510 662 Q615 745 720 676"/>
+    <path d="M720 676 Q825 745 930 662"/>
+  </g>
+  <g fill="#f5c663" opacity="0.88">
+    <circle cx="530" cy="680" r="6"/><circle cx="600" cy="696" r="7"/><circle cx="670" cy="686" r="6"/>
+    <circle cx="770" cy="686" r="6"/><circle cx="840" cy="696" r="7"/><circle cx="910" cy="680" r="6"/>
+    <circle cx="720" cy="705" r="9"/>
+  </g>
+  <!-- Hanging Jasmine Strings -->
+  <g stroke="#fff9eb" stroke-width="5" stroke-dasharray="4 3" opacity="0.85">
+    <line x1="510" y1="665" x2="510" y2="735"/>
+    <line x1="720" y1="670" x2="720" y2="742"/>
+    <line x1="930" y1="665" x2="930" y2="735"/>
+  </g>
+
+  <!-- Brass Kuthuvilakku Oil Lamps -->
+  <g transform="translate(415, 790)">
+    <circle cx="0" cy="-12" r="34" fill="url(#lampGlow)"/>
+    <path d="M-12 88 L12 88 L4 22 L-4 22 Z" fill="#9c6a24"/>
+    <ellipse cx="0" cy="22" rx="14" ry="5" fill="#c99434"/>
+    <path d="M0 -8 Q5 4 0 12 Q-5 4 0 -8 Z" fill="#ffdf7d"/>
+  </g>
+  <g transform="translate(1025, 790)">
+    <circle cx="0" cy="-12" r="34" fill="url(#lampGlow)"/>
+    <path d="M-12 88 L12 88 L4 22 L-4 22 Z" fill="#9c6a24"/>
+    <ellipse cx="0" cy="22" rx="14" ry="5" fill="#c99434"/>
+    <path d="M0 -8 Q5 4 0 12 Q-5 4 0 -8 Z" fill="#ffdf7d"/>
+  </g>
+
+  <!-- Stylized Bride, Priest & Groom Figures at Altar -->
+  <g fill="#5b3421" opacity="0.82">
+    <!-- Bride (Left) -->
+    <circle cx="622" cy="788" r="14"/>
+    <path d="M604 806 Q622 798 640 808 L648 880 L598 880 Z" fill="#7c2824"/>
+    <path d="M618 806 Q628 825 636 842" stroke="#f6e7c8" stroke-width="3" fill="none"/>
+    <!-- Priest (Center) -->
+    <circle cx="720" cy="796" r="13"/>
+    <path d="M700 814 Q720 806 740 814 L744 880 L696 880 Z" fill="#6b442a"/>
+    <!-- Groom (Right) -->
+    <circle cx="816" cy="782" r="14.5"/>
+    <path d="M796 802 Q816 794 836 802 L842 880 L792 880 Z" fill="#d9c09c"/>
+    <path d="M806 802 Q814 824 822 842" stroke="#b97b35" stroke-width="3" fill="none"/>
+  </g>
+
+  <!-- Open Carved Wooden Temple Doors Framing Far Left & Far Right -->
+  <g>
+    <rect x="0" y="0" width="76" height="960" fill="url(#doorEdge)"/>
+    <rect x="14" y="36" width="44" height="888" fill="none" stroke="#c99434" stroke-opacity="0.45" stroke-width="2"/>
+    <rect x="1364" y="0" width="76" height="960" fill="url(#doorEdge)"/>
+    <rect x="1382" y="36" width="44" height="888" fill="none" stroke="#c99434" stroke-opacity="0.45" stroke-width="2"/>
+  </g>
+</svg>
